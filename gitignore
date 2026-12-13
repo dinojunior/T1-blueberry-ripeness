@@ -1,0 +1,16 @@
+# 데이터와 학습 결과는 올리지 않는다 (데이터는 노트북이 Zenodo에서 내려받음)
+BlueberryDCM*/
+*.7z
+work/
+yolo_ds/
+runs/
+T1_blueberry/
+*.zip
+# best.pt만 올리고 다른 가중치는 뺀다
+*.pt
+!best.pt
+# 파이썬·주피터·OS 부산물
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
